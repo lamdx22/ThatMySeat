@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "50932741-9e52-42e5-aad2-46fc1819173c",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 184,
+  "height": 498,
+  "platformSettings": {},
+  "subMetas": {
+    "quaycafe_02": {
+      "ver": "1.0.6",
+      "uuid": "cb3ee718-9a4a-4edd-9bfe-8e433103a9f8",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "50932741-9e52-42e5-aad2-46fc1819173c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 184,
+      "height": 498,
+      "rawWidth": 184,
+      "rawHeight": 498,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

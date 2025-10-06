@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b387e508-9635-4a87-86a3-03c90a1b912f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 768,
+  "height": 768,
+  "platformSettings": {},
+  "subMetas": {
+    "Frog": {
+      "ver": "1.0.6",
+      "uuid": "7edc2a4b-8e03-4130-aec9-54f3ae249f48",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b387e508-9635-4a87-86a3-03c90a1b912f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 14,
+      "offsetY": 15.5,
+      "trimX": 32,
+      "trimY": 43,
+      "width": 732,
+      "height": 651,
+      "rawWidth": 768,
+      "rawHeight": 768,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

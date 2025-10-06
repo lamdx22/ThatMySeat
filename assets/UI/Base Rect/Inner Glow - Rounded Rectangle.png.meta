@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "3722c9c5-fa5b-46a4-b5d0-604f9046dbe8",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "Inner Glow - Rounded Rectangle": {
+      "ver": "1.0.6",
+      "uuid": "6e278857-813c-4d9f-a270-8c40585d47b7",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "3722c9c5-fa5b-46a4-b5d0-604f9046dbe8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 256,
+      "height": 256,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

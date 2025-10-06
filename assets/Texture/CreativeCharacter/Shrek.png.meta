@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e9178b29-f4a2-44ef-a0c5-10fd9500ba20",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 768,
+  "height": 768,
+  "platformSettings": {},
+  "subMetas": {
+    "Shrek": {
+      "ver": "1.0.6",
+      "uuid": "72359fa7-6b4d-4325-a740-b05a0181e000",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e9178b29-f4a2-44ef-a0c5-10fd9500ba20",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -4,
+      "offsetY": -22,
+      "trimX": 17,
+      "trimY": 44,
+      "width": 726,
+      "height": 724,
+      "rawWidth": 768,
+      "rawHeight": 768,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

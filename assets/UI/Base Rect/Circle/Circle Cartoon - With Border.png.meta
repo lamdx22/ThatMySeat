@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "64f57161-3002-40e1-b62a-6062eeae23af",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "Circle Cartoon - With Border": {
+      "ver": "1.0.6",
+      "uuid": "7cdb9aa1-0a92-414e-a6c3-6886c47dd559",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "64f57161-3002-40e1-b62a-6062eeae23af",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 256,
+      "height": 256,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

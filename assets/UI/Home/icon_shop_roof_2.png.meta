@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d01f2f5a-a9a6-4dd2-a03b-d724e84b45e7",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "icon_shop_roof_2": {
+      "ver": "1.0.6",
+      "uuid": "ddc1dbba-ec4c-4515-ab02-febdadf3e338",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d01f2f5a-a9a6-4dd2-a03b-d724e84b45e7",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 37,
+      "trimX": 28,
+      "trimY": 33,
+      "width": 200,
+      "height": 116,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

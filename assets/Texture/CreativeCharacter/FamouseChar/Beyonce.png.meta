@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "65993093-b684-4de4-a7bc-2cf639fd1861",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "Beyonce": {
+      "ver": "1.0.6",
+      "uuid": "875bea68-ef9d-4620-826d-de1e724e9a69",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "65993093-b684-4de4-a7bc-2cf639fd1861",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -1.5,
+      "trimX": 0,
+      "trimY": 3,
+      "width": 512,
+      "height": 509,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

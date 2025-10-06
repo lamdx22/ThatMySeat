@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "5fef527b-ee71-4562-a84d-6e8cdbc2351f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 86,
+  "height": 80,
+  "platformSettings": {},
+  "subMetas": {
+    "icon_extralife": {
+      "ver": "1.0.6",
+      "uuid": "94b89f0d-f1f4-4b56-93d7-41a4bd0476d5",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "5fef527b-ee71-4562-a84d-6e8cdbc2351f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 86,
+      "height": 80,
+      "rawWidth": 86,
+      "rawHeight": 80,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

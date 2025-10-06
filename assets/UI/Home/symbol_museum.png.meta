@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "19d33dbd-3e13-4a8f-bf8c-b122e5498d15",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 788,
+  "height": 539,
+  "platformSettings": {},
+  "subMetas": {
+    "symbol_museum": {
+      "ver": "1.0.6",
+      "uuid": "a6485fbc-d709-4259-853f-0f3a5d3a1ba6",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "19d33dbd-3e13-4a8f-bf8c-b122e5498d15",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 788,
+      "height": 539,
+      "rawWidth": 788,
+      "rawHeight": 539,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

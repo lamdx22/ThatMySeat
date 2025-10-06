@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1b39d237-f5d0-4cde-9507-e5929261d5b5",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "FR_restaurant": {
+      "ver": "1.0.6",
+      "uuid": "c4c501ef-7bcb-4635-ae69-07398ee30774",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1b39d237-f5d0-4cde-9507-e5929261d5b5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0,
+      "trimX": 16,
+      "trimY": 15,
+      "width": 223,
+      "height": 226,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
